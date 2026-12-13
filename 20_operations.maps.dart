@@ -27,8 +27,8 @@ void main() {
   print('${schools}');
 
   // Gymnasium Süd
-  //  final gymnasium = schools['Gymnasium Süd'];
-  //  print('Gymnasium Süd: ${gymnasium['students']} Schüler');
-  //  final subjects = gymnasium['subjects'];
-  //  print('Fächer: $subjects');
+  final gymnasium = schools['Gymnasium Süd'];
+  print('Gymnasium Süd: ${gymnasium?['students']} Schüler'); // 800
+  final subjects = gymnasium?['subjects'];
+  print('Fächer: $subjects');
 }

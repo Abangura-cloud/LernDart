@@ -32,5 +32,5 @@ void main() {
   print('Unternehmen hat ${company2.length} Abteilungen'); // 2
   print('Alle Unternehmen Employer: ${company2}');
   print('IT Abteilung: ${company2['IT']}');
-  print('Employer: ${company2['IT'] ?? 0}');
+  // print('Employer: ${company2['IT']}');
 }

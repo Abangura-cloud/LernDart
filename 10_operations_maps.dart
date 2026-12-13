@@ -15,10 +15,12 @@ void main() {
 
   final total = count * price;
 
-  print('$item: $count Stück a $price € = $total€');
+  print(
+    '$item: $count Stück a $price € = $total€',
+  ); // Apple 10 Stücks a 0.50€ = 5€
   // Inventar aktualisieren
   itemCount['apples'] = (itemCount['apples'] ?? 0) - 3; // 3 verkauft
-  itemCount['bananas'] = (itemCount['bananas'] ?? 0) + 2; // nachgeliefert
+  itemCount['bananas'] = (itemCount['bananas'] ?? 0) + 2; // 7 nachgeliefert
 
   print('Aktualisiert Bestände');
   print('Äpfel: ${itemCount['apples']}'); // 7

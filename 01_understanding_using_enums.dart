@@ -1,20 +1,16 @@
 void main() {
-  // Status-Variable mit String-Werten - fehleranfällig!
   String currentStatus = 'pending';
 
   // Status während der Bearbeitung ändern
   currentStatus = 'confirmed';
-  currentStatus = 'Shipped';
+  currentStatus = 'shipped';
+  currentStatus = 'delivered'; // Bestellung wurde geliefert
 
   // Überprüfung ob Bestellung abgeschlossen ist
   bool isOrderCompleted =
-      currentStatus == 'cancelled' ||
-      currentStatus == 'delivered'; // Tippfehler!
+      currentStatus.toLowerCase() == 'cancelled' ||
+      currentStatus.toLowerCase() == 'delivered';
 
   print('Aktueller Status: $currentStatus');
   print('Bestellung abgeschlossen: $isOrderCompleted');
-
-  // Weitere problematische Zuweisungen
-  // currentStatus = 'Shipped'; // Großschreibung!
-  // currentStatus = 'in transit'; // Neuer Wert - erlaubt?
 }
