@@ -3,9 +3,8 @@ import 'dart:io';
 void main() {
   /*
   1. Vollständige Konsolenanwendung entwickeln
-   . Celsius ↔ Fahrenheit Umrechner: Temperaturen zwischen Celsius und Fahrenheit umwandeln
+   . Taschenrechner: 2 Zahlen und einen Operator eingeben (+, -, *, /)
   */
-
   stdout.write('\n Rechner: \n');
   stdout.write('Bitte geben Sie Zahl 1 ein: ');
   String? inputA = stdin.readLineSync();
