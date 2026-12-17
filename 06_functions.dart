@@ -30,6 +30,7 @@ void main() {
   String fullName = formatName('Akmed', 'Bangura'); // Akmed Bangura
   bool canVote = isAdult(49);
   double tip = calculateTip(50.0, 15.0);
+
   printMessage('Hello word'); // keine Rückgabe
 
   print('Alter: $age');
