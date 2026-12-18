@@ -6,16 +6,16 @@ class Bank {
 }
 
 void deposit(double amount) {
-  Bank('Akmed', 100.00);
-  amount = 0.0;
+  Bank b1 = Bank('Akmed', 100.00);
   if (amount > 0) {
     double result = 100.00 + amount;
     print(result);
+  } else {
+    print('Ihre Belanz ist deselbe: 100.00');
   }
 }
 
 void main() {
-  print('Bitte geben sie Ihre ammount ein!:');
-
+  print('Bitte geben sie Akmed ammount ein!:');
   deposit(50.0);
 }
